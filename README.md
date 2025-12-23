@@ -34,8 +34,8 @@ Passionate about building web applications, gaming startups, and scalable system
 
 ## 📫 Connect With Me
 
-- Email: your.email@example.com  
+- Email: darkdivine.dev@gmail.com  
 - LinkedIn: [linkedin.com/in/yourname](#)  
-- Website: [delas.ir](https://delas.ir)
+- Website: [delas.ir](https://hamtana.com)
 
 ✨ *"For me, coding is not just a job, it's a way to build new and better worlds."*

@@ -1,121 +1,97 @@
+
 # Hi, I'm Sina Ghare Mohammadi (Dark Divine) 👋
 
-A **Software Developer, Product Builder, and Startup Enthusiast** from Shiraz, Iran. 🇮🇷
+**Software Developer · Product Builder · Startup Enthusiast**
 
-I'm an idea-driven developer with an entrepreneurial mindset and a passion for turning ambitious ideas into real-world products.
+📍 Shiraz, Iran 🇮🇷
 
-My expertise spans software engineering, web and application development, game development, workflow automation, product design, and scalable system architecture.
+I'm an idea-driven developer with an entrepreneurial mindset, passionate about turning ambitious ideas into real-world products.
 
-I'm particularly passionate about building innovative platforms, creating new digital products, solving complex problems, and exploring startup opportunities.
+I build software, websites, mobile and desktop applications, gaming platforms, automation solutions, and scalable systems.
 
-What excites me most isn't simply writing code — it's transforming ideas into reality, building something from scratch, and creating products that make a meaningful impact.
-
-Currently, I'm focused on developing innovative digital products, gaming platforms, automation solutions, and startup projects.
+I thrive on innovation, solving complex problems, and creating products from the ground up. I'm currently focused on building digital products, gaming ecosystems, and startup ventures.
 
 > Think big. Build from scratch. Create something meaningful.
 
-## 🚀 Areas of Expertise
-
-- Software Development & Engineering
-- Full-Stack Web Development
-- Desktop & Application Development
-- Game Development & Gaming Platforms
-- Workflow & Business Process Automation
-- API Development & System Integration
-- Software Architecture & Scalable Systems
-- UI/UX & Digital Product Design
-- DevOps & Infrastructure
-- Startup & Digital Product Development
-
 ## 🛠️ Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs,lua,cpp,cs,dotnet,postgres,docker&perline=12)](https://pixt.ir)
+[![Core Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs,cs,cpp,lua,dotnet,python,postgres&perline=12)](https://pixt.ir)
 
-## 🧰 Tools & Technologies
+[![Tools](https://skillicons.dev/icons?i=tailwind,bootstrap,materialui,vite,mongodb,mysql,redis,electron,wordpress,prisma,threejs,php&perline=12)](https://pixt.ir)
 
-[![My Skills](https://skillicons.dev/icons?i=tailwind,bootstrap,materialui,mongodb,mysql,redis,electron,wordpress,git,github,githubactions,postman,prisma,threejs,figma,php,ps,vercel,supabase,ubuntu,nginx,cloudflare&perline=12)](https://pixt.ir)
+[![Infrastructure](https://skillicons.dev/icons?i=docker,linux,ubuntu,nginx,cloudflare,git,github,githubactions,postman,vercel,supabase,bash&perline=12)](https://pixt.ir)
 
-### 🎨 Frontend Development
+[![Creative Tools](https://skillicons.dev/icons?i=figma,ps,ae,pr,blender,visualstudio,vscode,powershell&perline=12)](https://pixt.ir)
 
-- JavaScript, TypeScript
-- React.js, Next.js
+## 🚀 Skills & Technologies
+
+### 🌐 Web Development
+- React, Next.js, TypeScript, JavaScript, Vite
 - Tailwind CSS, Bootstrap, Material UI
-- Framer Motion, GSAP, Three.js
-- Zustand, TanStack Query, Swiper
+- Framer Motion, GSAP, Three.js, Swiper
+- Zustand, TanStack Query, WordPress
 
-### ⚙️ Backend Development
-
-- Node.js, NestJS, ASP.NET Core
-- REST API, GraphQL, Socket.IO
-- Prisma, TypeORM, Drizzle ORM
+### ⚙️ Backend & Databases
+- Node.js, NestJS, ASP.NET Core, PHP
+- REST API, GraphQL, WebSockets, Socket.IO
 - PostgreSQL, MongoDB, MySQL, Redis
+- Drizzle ORM, Prisma, TypeORM
+- Swagger, OpenAPI, Postman
+- OAuth 2.0, OpenID Connect, JWT
 
-### 💻 Software & Application Development
-
-- C#, C++, JavaScript, TypeScript
-- .NET, Electron
-- Desktop Application Development
-- Software Architecture
-- Cross-Platform Development
+### 📱 Mobile & Desktop Development
+- React Native, Expo
+- Electron, C#, .NET, C++
+- Cross-Platform Applications
 
 ### 🎮 Game Development
-
 - C++, C#, Lua
-- FiveM / Cfx.re
-- Multiplayer Gaming Systems
+- FiveM, Cfx.re, FXServer, txAdmin
 - Game Modding & Scripting
-- Gaming Platforms & Launchers
-- Game Mechanics & Gameplay Systems
+- Multiplayer Systems & Gaming Platforms
+- Gameplay Systems & Game Mechanics
 
-### 🤖 Automation & Integration
-
-- n8n
-- Workflow Automation
-- Business Process Automation
+### 🤖 Automation & AI
+- n8n, Python, PowerShell, Bash
+- Workflow & Business Process Automation
 - API & Webhook Integration
-- Custom Automation Scripts
-- System Integration
+- Local AI Models, Ollama
+- Custom Automation Tools
 
 ### ☁️ DevOps & Infrastructure
-
 - Docker, Docker Compose
-- Linux, Ubuntu
-- Nginx, Cloudflare
-- Git, GitHub, GitHub Actions
-- CI/CD Pipelines
-- Server Deployment & Management
+- Linux, Ubuntu Server, Windows
+- Nginx, Cloudflare, Reverse Proxy
+- Git, GitHub, GitHub Actions, CI/CD
 - Vercel, Supabase
+- SSH, SSL/TLS, Server Management
 
-### 🎯 Design & Creative Tools
+### 🎨 Design & Creative
+- UI/UX & Digital Product Design
+- Figma, Photoshop, Illustrator
+- Premiere Pro, After Effects
+- 3D Design, Blender
+- Design Systems & Prototyping
 
-- Figma
-- Adobe Photoshop
-- UI/UX Design
-- Design Systems
-- Digital Product Design
-- Prototyping
-
-### 💡 Business & Product Interests
-
+### 💡 Business & Product
 - Entrepreneurship & Startups
-- Product Development
+- Product Development & Innovation
 - Business Strategy
-- Product Innovation
 - Project Management
-- Technology & Gaming Industry
+- Software Architecture & System Design
 
 ## 📊 GitHub Stats
 
-![DarkDivine's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dark-Divine&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dark-Divine&show_icons=true&theme=github_dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Divine&layout=compact&theme=github_dark)
 
 ## 📫 Connect With Me
 
-- Email: [darkdivine.dev@gmail.com](mailto:darkdivine.dev@gmail.com)
-- LinkedIn: [Dark Divine](https://www.linkedin.com/in/darkdivine/)
-- Website: [PixelTuner](https://pixt.ir)
+- **Email:** [darkdivine.dev@gmail.com](mailto:darkdivine.dev@gmail.com)
+- **LinkedIn:** [Dark Divine](https://www.linkedin.com/in/darkdivine/)
+- **Website:** [PixelTuner](https://pixt.ir)
 
 ---
 
-✨ *"For me, technology is more than a tool. It's a way to turn imagination into reality and build things that don't exist yet."*
+*I don't just write code. I turn ideas into products.*

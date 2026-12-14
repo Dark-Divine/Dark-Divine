@@ -5,11 +5,11 @@ Passionate about building web applications, gaming startups, and scalable system
 
 ## 🛠 Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs,lua&perline=12)](https://hamtana.com)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs,lua,cpp&perline=12)](https://hamtana.com)
 
 ## My Other Skills
 
-[![My Skills](https://skillicons.dev/icons?i=tailwind,bootstrap,materialui,postgres,mongodb,mysql,wordpress,docker,git,github,githubactions,postman,prisma,threejs,figma,cs,dotnet,php,ps,vercel,supabase,ubuntu,nginx&perline=12)](https://hamtana.com)
+[![My Skills](https://skillicons.dev/icons?i=tailwind,bootstrap,materialui,postgres,mongodb,mysql,electron,wordpress,docker,git,github,githubactions,postman,prisma,threejs,figma,cs,dotnet,php,ps,vercel,supabase,ubuntu,nginx&perline=12)](https://hamtana.com)
 
 ### Frontend
 - Next.js, React.js, TypeScript, JavaScript  
@@ -25,7 +25,7 @@ Passionate about building web applications, gaming startups, and scalable system
 - Docker, Nginx, Cloudflare, Swagger  
 
 ### Others
-- C#, Lua (Roblox scripting), WordPress  
+- C#, C++, Lua, WordPress  
 - Figma, Photoshop
   
 ## Github Stats

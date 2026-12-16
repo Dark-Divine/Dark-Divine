@@ -84,7 +84,7 @@ I thrive on innovation, solving complex problems, and creating products from the
 
 <p align="left">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Dark-Divine&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github" alt="GitHub Stats" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=Dark-Divine&layout=compact&langs_count=4&theme=dark_github" alt="Top Languages" />
+  <img height="200" src="https://github-stats-extended.vercel.app/api/top-langs?username=Dark-Divine&layout=compact&langs_count=4&theme=dark_github" alt="Top Languages" />
 </p>
 
 ## 📫 Connect With Me

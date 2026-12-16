@@ -82,9 +82,10 @@ I thrive on innovation, solving complex problems, and creating products from the
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dark-Divine&show_icons=true&theme=github_dark)
-[![Sina's GitHub stats](https://github-stats-extended.vercel.app/api?username=Dark-Divine)](https://github.com/stats-organization/github-stats-extended&theme=github_dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Divine&layout=compact&theme=github_dark)
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Dark-Divine&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github" alt="GitHub Stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=Dark-Divine&layout=compact&langs_count=4&theme=dark_github" alt="Top Languages" />
+</p>
 
 ## 📫 Connect With Me
 
